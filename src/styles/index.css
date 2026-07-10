@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-english: "Inter";
+    --font-thai: "IBM Plex Sans Thai";
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    font-family: var(--font-english), theme("fontFamily.sans");
+    background: #f8fcff;
+  }
+
+  button {
+    font-family: inherit;
+  }
+}
